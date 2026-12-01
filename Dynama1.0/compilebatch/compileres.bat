@@ -1,2 +1,2 @@
-windres.exe "your_script.rc" --input-format=rc -O coff -o "output.res"
+windres.exe "res.rc" --input-format=rc -O coff -o "icon.res"
 pause
