@@ -1,0 +1,5 @@
+*.bat linguist-detectable
+*.cmd linguist-detectable
+*.rc linguist-detectable
+*.h linguist-detectable
+*.cpp linguist-detectable
