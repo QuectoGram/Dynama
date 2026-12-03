@@ -31,6 +31,7 @@ int main() {
     )-" << endl;
     cout << "                                        by User123573 (QuectoGram)" << endl;
     cout << "Press I to get information about this game" << endl;
+    // update
     while (!WindowShouldClose()) {
         if (IsKeyPressed(KEY_I) || (_kbhit() && tolower(_getch()) == 'i')) {
             AddPopupInformation("Version: 1.0, Written in: C++, By: User123573 (QuectoGram).", "Information");
