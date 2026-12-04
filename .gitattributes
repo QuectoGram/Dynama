@@ -3,3 +3,4 @@
 *.rc linguist-detectable
 *.h linguist-detectable
 *.cpp linguist-detectable
+*.iss linguist-detectable
