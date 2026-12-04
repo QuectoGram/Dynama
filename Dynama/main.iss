@@ -1,0 +1,18 @@
+[Setup]
+AppName=SquareGameSetup
+AppVersion=1.1
+DefaultDirName=C:\Program Files\Dynama-1.1\bin
+DefaultGroupName=Dynama-1.1
+UninstallDisplayIcon={app}\main.exe
+Compression=lzma2
+SolidCompression=yes
+PrivilegesRequired=admin
+[Files]
+Source: "Dynama-1.1.exe"; DestDir: "{app}"; Flags: ignoreversion
+Source: "glfw3.dll"; DestDir: "{app}"; Flags: ignoreversion
+Source: "libgcc_s_seh-1.dll"; DestDir: "{app}"; Flags: ignoreversion
+Source: "libraylib.dll"; DestDir: "{app}"; Flags: ignoreversion
+Source: "libstdc++-6.dll"; DestDir: "{app}"; Flags: ignoreversion
+Source: "libwinpthread-1.dll"; DestDir: "{app}"; Flags: ignoreversion
+[Icons]
+Name: "{userdesktop}\Dynama"; Filename: "{app}\Dynama-1.1.exe"; WorkingDir: "{app}"
