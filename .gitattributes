@@ -4,3 +4,4 @@
 *.h linguist-detectable
 *.cpp linguist-detectable
 *.iss linguist-detectable
+*.sh linguist-detectable
