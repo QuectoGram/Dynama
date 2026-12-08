@@ -1,3 +1,4 @@
+// add librarys and more
 #include "raylib.h"
 #define WIN32_LEAN_AND_MEAN
 #define Rectangle Win32Rectangle
@@ -11,6 +12,7 @@
 #include <conio.h>
 #include <iostream>
 using namespace std;
+// Start the code
 int main() {
     SetConsoleOutputCP(CP_UTF8);
     int screenwidth = 1300;
