@@ -18,7 +18,7 @@ int main() {
     int screenwidth = 1300;
     int screenheight = 1000;
     SetTraceLogLevel(LOG_NONE); 
-    InitWindow(screenwidth, screenheight, "Dynama 1.3 ChrismasUpdate");
+    InitWindow(screenwidth, screenheight, "Dynama 1.3 ChristmasUpdate");
     SetTargetFPS(60);
     float x = 650;
     float y = 450;
@@ -33,7 +33,7 @@ int main() {
     )-" << endl;
     cout << "                                        by User123573 (QuectoGram)" << endl;
     cout << "Press I to get information about this game" << endl;
-    cout << "Chrismas Update!!!" << endl;
+    cout << "Christmas Update!!!" << endl;
     // update
     while (!WindowShouldClose()) {
         if (IsKeyPressed(KEY_I) || (_kbhit() && tolower(_getch()) == 'i')) {
