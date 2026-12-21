@@ -6,3 +6,11 @@ Features: Added Christmas Update, change square to red for christmas
 # Made With
 C++ and C Header.
 ____________________________________________________________________________________________________________
+# Changes
+Changed Color to Red
+```cpp
+BeginDrawing();
+ClearBackground();
+DrawRectangle(x,y,150,150,RED);
+EndDrawing();
+```
