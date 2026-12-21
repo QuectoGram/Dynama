@@ -11,7 +11,7 @@ Changed Color to Red
 ```cpp
 #include "raylib.h"
 int main(){
-   // Variables and Creating Window Here
+   // Variables and Creating Window and Big Text Here
    while (!WindowShouldClose()){
         // Control here
         BeginDrawing();
