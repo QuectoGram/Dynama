@@ -9,9 +9,17 @@ ________________________________________________________________________________
 # Changes
 Changed Color to Red
 ```cpp
-BeginDrawing();
-ClearBackground();
-DrawRectangle(x,y,150,150,RED);
-EndDrawing();
+#include "raylib.h"
+int main(){
+   // Variables and Creating Window Here
+   while (!WindowShouldClose()){
+        // Control here
+        BeginDrawing();
+        ClearBackground();
+        DrawRectangle(x,y,150,150,RED);
+        EndDrawing();
+   }
+   CloseWindow();
+   
 ```
 ____________________________________________________________________________________________________________
