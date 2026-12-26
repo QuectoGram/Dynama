@@ -12,13 +12,14 @@
 #include <conio.h>
 #include <iostream>
 using namespace std;
-// Start the code
+// start code
 int main() {
     SetConsoleOutputCP(CP_UTF8);
+    AddSignature();
     int screenwidth = 1300;
     int screenheight = 1000;
     SetTraceLogLevel(LOG_NONE); 
-    InitWindow(screenwidth, screenheight, "Dynama 1.3 ChristmasUpdate");
+    InitWindow(screenwidth, screenheight, "Dynama 1.3");
     SetTargetFPS(60);
     float x = 650;
     float y = 450;
@@ -33,7 +34,6 @@ int main() {
     )-" << endl;
     cout << "                                        by User123573 (QuectoGram)" << endl;
     cout << "Press I to get information about this game" << endl;
-    cout << "Christmas Update!!!" << endl;
     // update
     while (!WindowShouldClose()) {
         if (IsKeyPressed(KEY_I) || (_kbhit() && tolower(_getch()) == 'i')) {
@@ -45,9 +45,10 @@ int main() {
         if (IsKeyDown(KEY_S) || IsKeyDown(KEY_DOWN)) y += speed;
         BeginDrawing();
         ClearBackground(RAYWHITE);
-        DrawRectangle(x, y, 150, 150, RED);
+        DrawRectangle(x, y, 150, 150, BLACK);
         EndDrawing();
     }
     CloseWindow();
     return 0;
 }
+
