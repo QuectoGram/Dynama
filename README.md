@@ -1,26 +1,31 @@
-# Dynama 1.3 Christmas Update
+# Dynama 1.3
 Dynama is a open source Game like [SquareGame](https://github.com/QuectoGram/SquareGame-2.1-Pre-Release-1) but with better features.
 
-Features: Added Christmas Update, change square to red for christmas
+Features: Added Signature
 
 # Made With
 C++ and C Header.
 ____________________________________________________________________________________________________________
 # Changes
-Changed Color to Red
+Added Signature on C++ Code And C Header Code
 ```cpp
-#include "raylib.h"
+#include "dynama.h"
 int main(){
-   // Variables and Creating Window and Big Text Here
-   while (!WindowShouldClose()){
-        // Control here
-        BeginDrawing();
-        ClearBackground();
-        DrawRectangle(x,y,150,150,RED);
-        EndDrawing();
-   }
-   CloseWindow();
+   AddSignature();
+   return 0;
 }
    
+```
+```cpp
+#pragma once
+#include <limits>
+#include <iostream>
+inline void AddSignature(){
+    using namespace std;
+    cout<<"Enter Your Name: ";
+    string name;
+    cin >> name;
+    cout<<"Your Name: "<<name<<endl;
+}
 ```
 ____________________________________________________________________________________________________________
