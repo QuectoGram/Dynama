@@ -37,6 +37,7 @@ int main() {
     // update
     while (!WindowShouldClose()) {
         if (IsKeyPressed(KEY_I) || (_kbhit() && tolower(_getch()) == 'i')) {
+            // make popup
             AddPopupInformation("Version: 1.1, Written in: C++ C Header, By: User123573 (QuectoGram) Licensed: MIT License.", "Information");
         }
         if (IsKeyDown(KEY_A) || IsKeyDown(KEY_LEFT)) x -= speed;
