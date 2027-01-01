@@ -5,6 +5,8 @@ Features: Added Signature
 
 # Made With
 C++ and C Header.
+# License
+Licensed : MIT, APACHE, GPL3.0, UNLICENSE
 ____________________________________________________________________________________________________________
 # Changes
 Added Signature on C++ Code And C Header Code
