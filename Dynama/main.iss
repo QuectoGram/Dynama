@@ -1,7 +1,7 @@
 [Setup]
-AppName=SquareGameSetup
+AppName=Dynama
 AppVersion=1.3
-DefaultDirName=C:\Program Files\Dynama-1.2CU\bin
+DefaultDirName=C:\Program Files\Dynama-1.3\bin
 DefaultGroupName=Dynama-1.3
 UninstallDisplayIcon={app}\main.exe
 Compression=lzma2
