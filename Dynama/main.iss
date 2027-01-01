@@ -16,3 +16,4 @@ Source: "libstdc++-6.dll"; DestDir: "{app}"; Flags: ignoreversion
 Source: "libwinpthread-1.dll"; DestDir: "{app}"; Flags: ignoreversion
 [Icons]
 Name: "{userdesktop}\Dynama"; Filename: "{app}\Dynama-1.3.exe"; WorkingDir: "{app}"
+
